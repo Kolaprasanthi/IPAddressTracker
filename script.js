@@ -1,10 +1,3 @@
-import {LeafletMap, TileLayer} from 'leaflet';
-
-const map = L.map("map").setView([20, 0], 2);  
-new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-	maxZoom: 19,
-	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-}).addTo(map);
 
 const apiKey = "at_Yvnyheg9ERkXyXDBUzqO5xR3AAlUk"; // your ipify key goes here
 
