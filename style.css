@@ -80,8 +80,11 @@ h2 {
     } 
     
 
-dt { 
-    font-size: 12px;
+dt {  
+    margin: 5px 0 16px;
+    font-size: 17px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
      color: hsl(0, 0%, 59%); 
      text-transform: uppercase;
      } 
