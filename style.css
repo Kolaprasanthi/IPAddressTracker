@@ -10,12 +10,15 @@ body {
 }
 
 header {
-  background-color: hsl(228, 45%, 44%);             
-  background-image: url("images/pattern-bg-mobile.png");
-  background-size: cover;                            
-  color: white;
-  padding: 20px;
+  position: relative;
+  z-index: 2000;
+  height: 220px;
+  padding: 24px 24px 0;
   text-align: center;
+  color: white;
+  background-color: hsl(228, 45%, 44%);
+  background-image: url("images/pattern-bg-mobile.png");
+  background-size: cover;
 }
 
 label { 
