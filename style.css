@@ -64,14 +64,16 @@ input:focus, button:focus {
      min-height: 1.5em;
      } 
      
-
 section {
+  width: 85%;
+  max-width: 1110px;
+  margin: 0 auto;
   background-color: white;
-  color: hsl(0, 0%, 17%);
-  border-radius: 10px;
-  padding: 16px;
-  max-width: 1000px;
-  margin: 10px auto 0;
+  border-radius: 15px;
+  padding: 35px 0;
+  position: relative;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 10%);
 }
 
 h2 {
@@ -80,21 +82,40 @@ h2 {
     } 
     
 
-dt {  
-    margin: 5px 0 16px;
-    font-size: 17px;
-    font-weight: bold;
-    overflow-wrap: anywhere;
-     color: hsl(0, 0%, 59%); 
-     text-transform: uppercase;
-     } 
+dl {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0;
+}
 
-dd { 
-    margin: 4px 0 16px; 
-    font-size: 20px; 
-    font-weight: bold; 
-    overflow-wrap: anywhere;
- } 
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 30px;
+  text-align: left;
+  min-width: 0;
+}
+.info:not(:first-child) {
+  border-left: 1px solid #ddd;
+}
+
+
+dt {
+  font-size: 12px;
+  font-weight: 700;
+  color: hsl(0, 0%, 59%);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+dd {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: hsl(0, 0%, 17%);
+  overflow-wrap: anywhere;
+}
 
 
 #map { 
@@ -102,11 +123,32 @@ dd {
 } 
 
 
-
-
 @media (min-width: 800px) {
-  header { background-image: url("images/pattern-bg-desktop.png"); } 
-  section { display: flex; text-align: left; }  
-  dl { display: flex; gap: 40px; margin: 0; }    
-  dd { margin-bottom: 0; }
+  header {
+    background-image: url("images/pattern-bg-desktop.png");
+  }
+}
+
+@media (max-width: 799px) {
+  dl {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .info {
+    text-align: center;
+    gap: 6px;
+  }
+
+  .info:not(:first-child) {
+    border-left: none;
+  }
+
+  dt {
+    font-size: 10px;
+  }
+
+  dd {
+    font-size: 20px;
+  }
 }
