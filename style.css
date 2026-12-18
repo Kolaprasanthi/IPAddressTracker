@@ -66,11 +66,11 @@ input:focus, button:focus {
      
 section {
   width: 85%;
-  max-width: 1110px;
+  max-width: 1152px;
   margin: 0 auto;
   background-color: white;
   border-radius: 15px;
-  padding: 35px 0;
+  padding:  22px 0;
   position: relative;
   z-index: 1000;
   box-shadow: 0 10px 30px rgb(0 0 0 / 10%);
