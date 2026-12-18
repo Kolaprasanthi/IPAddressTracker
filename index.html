@@ -1,71 +1,81 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
-  		<script type="importmap">
+  <script type="importmap">
 		{"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
 	</script>
-<link rel="stylesheet" href="style.css">
-<script type="module" src="script.js" defer></script>
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>   
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <title> IP Address Tracker</title>
 
   <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
   </style>
 </head>
+
 <body>
 
- <header> 
-    <h1>IP Address Tracker</h1> 
+  <header>
+    <h1>IP Address Tracker</h1>
 
-    <form id="form"> 
-      <label for="search">Search for any IP address or domain</label> 
-      <input id="search" type="text" placeholder="Search for any IP address or domain"> 
-      <button type="submit" aria-label="Search"><img src="./images/icon-arrow.svg"></button> 
+    <form id="form">
+      <label for="search">Search for any IP address or domain</label>
+      <input id="search" type="text" placeholder="Search for any IP address or domain">
+      <button type="submit" aria-label="Search"><img src="./images/icon-arrow.svg"></button>
     </form>
 
-    <p id="error" role="alert"></p> 
+    <p id="error" role="alert"></p>
 
-<section aria-live="polite">
-  <h2>Results</h2>
+    <section aria-live="polite">
+      <h2>Results</h2>
 
-  <dl>
-    <div class="info">
-      <dt>IP Address</dt>
-      <dd id="ip">-</dd>
-    </div>
+      <dl>
+        <div class="info">
+          <dt>IP Address</dt>
+          <dd id="ip">-</dd>
+        </div>
 
-    <div class="info">
-      <dt>Location</dt>
-      <dd id="location">-</dd>
-    </div>
+        <div class="info">
+          <dt>Location</dt>
+          <dd id="location">-</dd>
+        </div>
 
-    <div class="info">
-      <dt>Timezone</dt>
-      <dd id="timezone">-</dd>
-    </div>
+        <div class="info">
+          <dt>Timezone</dt>
+          <dd id="timezone">-</dd>
+        </div>
 
-    <div class="info">
-      <dt>ISP</dt>
-      <dd id="isp">-</dd>
-    </div>
-  </dl>
-</section>
+        <div class="info">
+          <dt>ISP</dt>
+          <dd id="isp">-</dd>
+        </div>
+      </dl>
+    </section>
   </header>
 
   <main>
-    <div id="map" role="region" aria-label="Map showing the IP address location"></div> 
+    <div id="map" role="region" aria-label="Map showing the IP address location"></div>
   </main>
-  
+
   <div class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
     Coded by <a href="#">Prasanthi Kola</a>.
   </div>
 </body>
+
 </html>

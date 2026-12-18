@@ -1,154 +1,155 @@
-* 
-{ 
-    box-sizing: border-box; 
-} 
+* {
+    box-sizing: border-box;
+}
 
 body {
-  margin: 0;                      
-  font-family: Arial, sans-serif; 
-  color: hsl(0, 0%, 17%);         
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: hsl(0, 0%, 17%);
 }
 
 header {
-  position: relative;
-  z-index: 2000;
-  height: 220px;
-  padding: 24px 24px 0;
-  text-align: center;
-  color: white;
-  background-color: hsl(228, 45%, 44%);
-  background-image: url("images/pattern-bg-mobile.png");
-  background-size: cover;
+    position: relative;
+    z-index: 2000;
+    height: 220px;
+    padding: 24px 24px 0;
+    text-align: center;
+    color: white;
+    background-color: hsl(228, 45%, 44%);
+    background-image: url("images/pattern-bg-mobile.png");
+    background-size: cover;
 }
 
-label { 
+label {
     position: absolute;
-     left: -9999px;
-     } 
+    left: -9999px;
+}
 
-form { 
+form {
     display: flex;
-     max-width: 500px; 
-     margin: 0 auto;
-     }
+    max-width: 500px;
+    margin: 0 auto;
+}
 
 input {
-  flex: 1;          
-  padding: 14px;
-  font-size: 18px;      
-  border: none;
-  border-radius: 10px 0 0 10px;
+    flex: 1;
+    padding: 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px 0 0 10px;
 }
 
 button {
-  padding: 0 20px;
-  border: none;
-  background-color: hsl(0, 0%, 17%);
-  color: white;
-  border-radius: 0 10px 10px 0;
-  cursor: pointer;     
+    padding: 0 20px;
+    border: none;
+    background-color: hsl(0, 0%, 17%);
+    color: white;
+    border-radius: 0 10px 10px 0;
+    cursor: pointer;
 }
 
-button:hover { 
-    background-color: hsl(0, 0%, 35%); 
-} 
+button:hover {
+    background-color: hsl(0, 0%, 35%);
+}
 
 
-input:focus, button:focus {
-     outline: 3px solid yellow;
-     } 
-     
+input:focus,
+button:focus {
+    outline: 3px solid yellow;
+}
 
-#error { 
+
+#error {
     color: #ffd5d5;
-     min-height: 1.5em;
-     } 
-     
+    min-height: 1.5em;
+}
+
 section {
-  width: 85%;
-  max-width: 1152px;
-  margin: 0 auto;
-  background-color: white;
-  border-radius: 15px;
-  padding:  22px 0;
-  position: relative;
-  z-index: 1000;
-  box-shadow: 0 10px 30px rgb(0 0 0 / 10%);
+    width: 85%;
+    max-width: 1152px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 15px;
+    padding: 22px 0;
+    position: relative;
+    z-index: 1000;
+    box-shadow: 0 10px 30px rgb(0 0 0 / 10%);
 }
 
 h2 {
-     position: absolute;
-      left: -9999px; 
-    } 
-    
+    position: absolute;
+    left: -9999px;
+}
+
 
 dl {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  margin: 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0;
 }
 
 .info {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding: 0 30px;
-  text-align: left;
-  min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 30px;
+    text-align: left;
+    min-width: 0;
 }
+
 .info:not(:first-child) {
-  border-left: 1px solid #ddd;
+    border-left: 1px solid #ddd;
 }
 
 
 dt {
-  font-size: 12px;
-  font-weight: 700;
-  color: hsl(0, 0%, 59%);
-  text-transform: uppercase;
-  letter-spacing: 1.5px;
+    font-size: 12px;
+    font-weight: 700;
+    color: hsl(0, 0%, 59%);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
 }
 
 dd {
-  margin: 0;
-  font-size: 24px;
-  font-weight: 700;
-  color: hsl(0, 0%, 17%);
-  overflow-wrap: anywhere;
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: hsl(0, 0%, 17%);
+    overflow-wrap: anywhere;
 }
 
 
-#map { 
-    height: 60vh; 
-} 
+#map {
+    height: 60vh;
+}
 
 
 @media (min-width: 800px) {
-  header {
-    background-image: url("images/pattern-bg-desktop.png");
-  }
+    header {
+        background-image: url("images/pattern-bg-desktop.png");
+    }
 }
 
 @media (max-width: 799px) {
-  dl {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
+    dl {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
 
-  .info {
-    text-align: center;
-    gap: 6px;
-  }
+    .info {
+        text-align: center;
+        gap: 6px;
+    }
 
-  .info:not(:first-child) {
-    border-left: none;
-  }
+    .info:not(:first-child) {
+        border-left: none;
+    }
 
-  dt {
-    font-size: 10px;
-  }
+    dt {
+        font-size: 10px;
+    }
 
-  dd {
-    font-size: 20px;
-  }
+    dd {
+        font-size: 20px;
+    }
 }
