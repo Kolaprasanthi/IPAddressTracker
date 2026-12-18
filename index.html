@@ -5,9 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css">
+  	<script type="importmap">
+		{"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"}}
+	</script>
 <link rel="stylesheet" href="style.css">
 <script src="/script.js" defer></script>
-  <title>Frontend Mentor | IP Address Tracker</title>
+  <title> IP Address Tracker</title>
 
   <style>
     .attribution { font-size: 11px; text-align: center; }
@@ -16,15 +20,31 @@
 </head>
 <body>
 
- <h3>IP Address Tracker</h3> 
+ <header> 
+    <h1>IP Address Tracker</h1> 
 
-  <textarea>for any IP address or domain</textarea> 
+    <form id="form"> 
+      <label for="search">Search for any IP address or domain</label> 
+      <input id="search" type="text" placeholder="Search for any IP address or domain"> 
+      <button type="submit" aria-label="Search">Go</button> 
+    </form>
 
-  IP Address
-  Location
-  Timezone
-    UTC <!-- add offset value dynamically using the API -->
-  ISP
+    <p id="error" role="alert"></p> 
+
+    <section aria-live="polite">
+      <h2>Results</h2>
+      <dl> 
+        <dt>IP Address</dt><dd id="ip">-</dd>
+        <dt>Location</dt><dd id="location">-</dd>
+        <dt>Timezone</dt><dd id="timezone">-</dd>
+        <dt>ISP</dt><dd id="isp">-</dd>
+      </dl>
+    </section>
+  </header>
+
+  <main>
+    <div id="map" role="region" aria-label="Map showing the IP address location"></div> 
+  </main>
   
   <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
