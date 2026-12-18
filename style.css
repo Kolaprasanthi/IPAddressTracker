@@ -1,0 +1,106 @@
+* 
+{ 
+    box-sizing: border-box; 
+} 
+
+body {
+  margin: 0;                      
+  font-family: Arial, sans-serif; 
+  color: hsl(0, 0%, 17%);         
+}
+
+header {
+  background-color: hsl(228, 45%, 44%);             
+  background-image: url("images/pattern-bg-mobile.png");
+  background-size: cover;                            
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+label { 
+    position: absolute;
+     left: -9999px;
+     } 
+
+form { 
+    display: flex;
+     max-width: 500px; 
+     margin: 0 auto;
+     }
+
+input {
+  flex: 1;          
+  padding: 14px;
+  font-size: 18px;      
+  border: none;
+  border-radius: 10px 0 0 10px;
+}
+
+button {
+  padding: 0 20px;
+  border: none;
+  background-color: hsl(0, 0%, 17%);
+  color: white;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;     
+}
+
+button:hover { 
+    background-color: hsl(0, 0%, 35%); 
+} 
+
+
+input:focus, button:focus {
+     outline: 3px solid yellow;
+     } 
+     
+
+#error { 
+    color: #ffd5d5;
+     min-height: 1.5em;
+     } 
+     
+
+section {
+  background-color: white;
+  color: hsl(0, 0%, 17%);
+  border-radius: 10px;
+  padding: 16px;
+  max-width: 1000px;
+  margin: 10px auto 0;
+}
+
+h2 {
+     position: absolute;
+      left: -9999px; 
+    } 
+    
+
+dt { 
+    font-size: 12px;
+     color: hsl(0, 0%, 59%); 
+     text-transform: uppercase;
+     } 
+
+dd { 
+    margin: 4px 0 16px; 
+    font-size: 20px; 
+    font-weight: bold; 
+    overflow-wrap: anywhere;
+ } 
+
+
+#map { 
+    height: 60vh; 
+} 
+
+
+
+
+@media (min-width: 800px) {
+  header { background-image: url("images/pattern-bg-desktop.png"); } 
+  section { display: flex; text-align: left; }  
+  dl { display: flex; gap: 40px; margin: 0; }    
+  dd { margin-bottom: 0; }
+}
